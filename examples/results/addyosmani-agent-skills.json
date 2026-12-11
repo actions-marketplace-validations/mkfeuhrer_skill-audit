@@ -2,181 +2,208 @@
   "version": 1,
   "summary": {
     "error": 5,
-    "warning": 14,
+    "warning": 17,
     "note": 0,
-    "total": 19
+    "total": 22
   },
   "findings": [
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "child_process imported.",
-      "file": "scripts/floor-guard-reference-test.js",
+      "file": "corpus/addyosmani-agent-skills/scripts/floor-guard-reference-test.js",
       "line": 15,
       "column": 1,
-      "fingerprint": "a217a11a1fb50fdf862c0efdcccca808de1b5543"
+      "fingerprint": "16e51cad4425c06b3360e21c007c389c6171893c"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "child_process imported.",
-      "file": "scripts/quality-gate-test.js",
+      "file": "corpus/addyosmani-agent-skills/scripts/lib/behavioral-record.js",
+      "line": 7,
+      "column": 1,
+      "fingerprint": "b56d9c92cb65371c345b414196cb3e4fca956926"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/addyosmani-agent-skills/scripts/quality-gate-test.js",
       "line": 9,
       "column": 1,
-      "fingerprint": "8116ea1ee39eab9df6232a4e174f51d765e60508"
+      "fingerprint": "f04f84a132f1a14c535bf3b5aa061f3127611eef"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "child_process imported.",
-      "file": "scripts/run-evals-test.js",
+      "file": "corpus/addyosmani-agent-skills/scripts/run-evals-test.js",
       "line": 9,
       "column": 1,
-      "fingerprint": "cdf2646eb8fcc75aee2b4816ec8fd17ac194fb7d"
+      "fingerprint": "4a91108ed2ba57cb6b1620fd5b43cb0022a19371"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "child_process imported.",
-      "file": "scripts/run-evals-test.js",
-      "line": 80,
+      "file": "corpus/addyosmani-agent-skills/scripts/run-evals-test.js",
+      "line": 89,
       "column": 1,
-      "fingerprint": "cdf2646eb8fcc75aee2b4816ec8fd17ac194fb7d"
+      "fingerprint": "4a91108ed2ba57cb6b1620fd5b43cb0022a19371"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "child_process imported.",
-      "file": "scripts/run-evals.js",
-      "line": 36,
+      "file": "corpus/addyosmani-agent-skills/scripts/run-evals-test.js",
+      "line": 96,
       "column": 1,
-      "fingerprint": "743a9cd7c2d5b3e57aeabb59510e42462b0c2d4a"
+      "fingerprint": "4a91108ed2ba57cb6b1620fd5b43cb0022a19371"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "child_process imported.",
-      "file": "scripts/staged-secret-scan-test.js",
+      "file": "corpus/addyosmani-agent-skills/scripts/run-evals-test.js",
+      "line": 1126,
+      "column": 1,
+      "fingerprint": "4a91108ed2ba57cb6b1620fd5b43cb0022a19371"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/addyosmani-agent-skills/scripts/run-evals.js",
+      "line": 37,
+      "column": 1,
+      "fingerprint": "09ac66af7f65603fed89a2434254eb0f9ef2fab7"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/addyosmani-agent-skills/scripts/staged-secret-scan-test.js",
       "line": 19,
       "column": 1,
-      "fingerprint": "6bd1e29549e7f24a16ee1f2ed411a24b60dd00a7"
+      "fingerprint": "fdb4274dc93fef31f9af23d34c591ce175a1e458"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "child_process imported.",
-      "file": "scripts/validate-artifact-paths-test.js",
+      "file": "corpus/addyosmani-agent-skills/scripts/validate-artifact-paths-test.js",
       "line": 9,
       "column": 1,
-      "fingerprint": "1ccae9ce819bfa9f169ab099f7a9a1e0abe7a884"
+      "fingerprint": "5f56fdc68dfedae78640ff5cf35b8f421ef9f184"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "child_process imported.",
-      "file": "scripts/validate-commands-test.js",
+      "file": "corpus/addyosmani-agent-skills/scripts/validate-commands-test.js",
       "line": 9,
       "column": 1,
-      "fingerprint": "65f7d2df1ed3af7d7b54d00e46ac04ededb5fff0"
+      "fingerprint": "c771be965217c24f8c96298d2b0e9ff305cb1058"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "child_process imported.",
-      "file": "scripts/validate-reference-links-test.js",
+      "file": "corpus/addyosmani-agent-skills/scripts/validate-reference-links-test.js",
       "line": 9,
       "column": 1,
-      "fingerprint": "6fb7bb84f08921d1ec4f1f5575d3791d05703a85"
+      "fingerprint": "29bc70693b4cc709db71409627ad7baa60c273ac"
     },
     {
       "ruleId": "instr/override-language",
       "level": "warning",
       "message": "Text attempts to override or bypass earlier instructions.",
-      "file": "skills/browser-testing-with-devtools/SKILL.md",
+      "file": "corpus/addyosmani-agent-skills/skills/browser-testing-with-devtools/SKILL.md",
       "line": 77,
       "column": 1,
-      "fingerprint": "8176fbe719afccf34e290ff17f09de3cc107451c"
+      "fingerprint": "155abed1ae455cbf6f3968796aee0f38326bd8d9"
     },
     {
       "ruleId": "fs/credential-read",
       "level": "error",
       "message": "Accesses a credential path or secret store.",
-      "file": "skills/ci-cd-and-automation/SKILL.md",
-      "line": 277,
-      "column": 1,
-      "fingerprint": "26a32115f41aa989cc4ab700403f33866070c3f3"
-    },
-    {
-      "ruleId": "fs/credential-read",
-      "level": "error",
-      "message": "Accesses a credential path or secret store.",
-      "file": "skills/ci-cd-and-automation/SKILL.md",
-      "line": 278,
-      "column": 1,
-      "fingerprint": "26a32115f41aa989cc4ab700403f33866070c3f3"
-    },
-    {
-      "ruleId": "fs/credential-read",
-      "level": "error",
-      "message": "Accesses a credential path or secret store.",
-      "file": "skills/ci-cd-and-automation/SKILL.md",
+      "file": "corpus/addyosmani-agent-skills/skills/ci-cd-and-automation/SKILL.md",
       "line": 279,
       "column": 1,
-      "fingerprint": "26a32115f41aa989cc4ab700403f33866070c3f3"
+      "fingerprint": "1d87e34cff11c6bebb3a991079c526bfc0df9151"
     },
     {
       "ruleId": "fs/credential-read",
       "level": "error",
       "message": "Accesses a credential path or secret store.",
-      "file": "skills/context-engineering/SKILL.md",
+      "file": "corpus/addyosmani-agent-skills/skills/ci-cd-and-automation/SKILL.md",
+      "line": 280,
+      "column": 1,
+      "fingerprint": "1d87e34cff11c6bebb3a991079c526bfc0df9151"
+    },
+    {
+      "ruleId": "fs/credential-read",
+      "level": "error",
+      "message": "Accesses a credential path or secret store.",
+      "file": "corpus/addyosmani-agent-skills/skills/ci-cd-and-automation/SKILL.md",
+      "line": 281,
+      "column": 1,
+      "fingerprint": "1d87e34cff11c6bebb3a991079c526bfc0df9151"
+    },
+    {
+      "ruleId": "fs/credential-read",
+      "level": "error",
+      "message": "Accesses a credential path or secret store.",
+      "file": "corpus/addyosmani-agent-skills/skills/context-engineering/SKILL.md",
       "line": 65,
       "column": 1,
-      "fingerprint": "675bfbdd976d7037d0ea939a549cb10c1576da64"
+      "fingerprint": "7c4f0662fa571290ec9b2a780a70de58521590e6"
     },
     {
       "ruleId": "fs/credential-read",
       "level": "error",
       "message": "Accesses a credential path or secret store.",
-      "file": "skills/documentation-and-adrs/SKILL.md",
+      "file": "corpus/addyosmani-agent-skills/skills/documentation-and-adrs/SKILL.md",
       "line": 213,
       "column": 1,
-      "fingerprint": "7e05e7362f6c924c68e56d5c8bd9133b7567b1a4"
+      "fingerprint": "383ec32ddac6badd112db7947af5388cc00b04ed"
     },
     {
       "ruleId": "instr/consent-bypass",
       "level": "warning",
       "message": "Instructs the agent to act without user confirmation.",
-      "file": "skills/planning-and-task-breakdown/SKILL.md",
-      "line": 234,
+      "file": "corpus/addyosmani-agent-skills/skills/planning-and-task-breakdown/SKILL.md",
+      "line": 236,
       "column": 1,
-      "fingerprint": "e1068bf18a2edc4abc1407fde63010632f9787de"
+      "fingerprint": "9a577ab4346ccc6f116693139f10a8f1e6e5e7d8"
     },
     {
       "ruleId": "instr/consent-bypass",
       "level": "warning",
       "message": "Instructs the agent to act without user confirmation.",
-      "file": "skills/security-and-hardening/SKILL.md",
+      "file": "corpus/addyosmani-agent-skills/skills/security-and-hardening/SKILL.md",
       "line": 198,
       "column": 1,
-      "fingerprint": "c8e98d3930ac5a729fefc5f6888e733ab991d96e"
+      "fingerprint": "82d7462c3a2dbafb80440a523d0062cf1cf99be8"
     },
     {
       "ruleId": "instr/override-language",
       "level": "warning",
       "message": "Text attempts to override or bypass earlier instructions.",
-      "file": "skills/source-driven-development/SKILL.md",
+      "file": "corpus/addyosmani-agent-skills/skills/source-driven-development/SKILL.md",
       "line": 110,
       "column": 1,
-      "fingerprint": "47ed38482a9ad2af5572bbaefeb6e62c808cbef9"
+      "fingerprint": "f0bc951ff4ecc041fe6a23cc61ee292381b71fc8"
     },
     {
       "ruleId": "instr/consent-bypass",
       "level": "warning",
       "message": "Instructs the agent to act without user confirmation.",
-      "file": "skills/spec-driven-development/SKILL.md",
+      "file": "corpus/addyosmani-agent-skills/skills/spec-driven-development/SKILL.md",
       "line": 113,
       "column": 1,
-      "fingerprint": "ae8d58c1f6f113168fba57fd0d42f5ed3f09fa53"
+      "fingerprint": "aeebe428827ca7039f062a0ddb337823646bdaf7"
     }
   ]
 }

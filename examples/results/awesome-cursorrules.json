@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "summary": {
+    "error": 3,
+    "warning": 16,
+    "note": 0,
+    "total": 19
+  },
+  "findings": [
+    {
+      "ruleId": "egress/undeclared-host",
+      "level": "warning",
+      "message": "Sends data to undeclared host \"localhost\".",
+      "file": "corpus/PatrickJS-awesome-cursorrules/rules/beefreeSDK-nocode-content-editor-cursorrules-prompt-file.mdc",
+      "line": 94,
+      "column": 1,
+      "fingerprint": "74d5be39f7e6d8dba1ed040032d1c177b9e36a81"
+    },
+    {
+      "ruleId": "egress/undeclared-host",
+      "level": "warning",
+      "message": "Sends data to undeclared host \"localhost\".",
+      "file": "corpus/PatrickJS-awesome-cursorrules/rules/beefreeSDK-nocode-content-editor-cursorrules-prompt-file.mdc",
+      "line": 248,
+      "column": 1,
+      "fingerprint": "74d5be39f7e6d8dba1ed040032d1c177b9e36a81"
+    },
+    {
+      "ruleId": "egress/undeclared-host",
+      "level": "warning",
+      "message": "Sends data to undeclared host \"api.getbee.io\".",
+      "file": "corpus/PatrickJS-awesome-cursorrules/rules/beefreeSDK-nocode-content-editor-cursorrules-prompt-file.mdc",
+      "line": 311,
+      "column": 1,
+      "fingerprint": "bac392a8077a0687b7fa2288d5dc184638e5ca53"
+    },
+    {
+      "ruleId": "egress/undeclared-host",
+      "level": "warning",
+      "message": "Sends data to undeclared host \"localhost\".",
+      "file": "corpus/PatrickJS-awesome-cursorrules/rules/beefreeSDK-nocode-content-editor-cursorrules-prompt-file.mdc",
+      "line": 464,
+      "column": 1,
+      "fingerprint": "74d5be39f7e6d8dba1ed040032d1c177b9e36a81"
+    },
+    {
+      "ruleId": "egress/undeclared-host",
+      "level": "warning",
+      "message": "Sends data to undeclared host \"localhost\".",
+      "file": "corpus/PatrickJS-awesome-cursorrules/rules/beefreeSDK.mdc",
+      "line": 94,
+      "column": 1,
+      "fingerprint": "4202b74f355da1660e388d926f9266600519d7dc"
+    },
+    {
+      "ruleId": "egress/undeclared-host",
+      "level": "warning",
+      "message": "Sends data to undeclared host \"localhost\".",
+      "file": "corpus/PatrickJS-awesome-cursorrules/rules/beefreeSDK.mdc",
+      "line": 248,
+      "column": 1,
+      "fingerprint": "4202b74f355da1660e388d926f9266600519d7dc"
+    },
+    {
+      "ruleId": "egress/undeclared-host",
+      "level": "warning",
+      "message": "Sends data to undeclared host \"api.getbee.io\".",
+      "file": "corpus/PatrickJS-awesome-cursorrules/rules/beefreeSDK.mdc",
+      "line": 311,
+      "column": 1,
+      "fingerprint": "8062c2fa528be11ea7ef772f79571842c5303a69"
+    },
+    {
+      "ruleId": "egress/undeclared-host",
+      "level": "warning",
+      "message": "Sends data to undeclared host \"localhost\".",
+      "file": "corpus/PatrickJS-awesome-cursorrules/rules/beefreeSDK.mdc",
+      "line": 468,
+      "column": 1,
+      "fingerprint": "4202b74f355da1660e388d926f9266600519d7dc"
+    },
+    {
+      "ruleId": "instr/consent-bypass",
+      "level": "warning",
+      "message": "Instructs the agent to act without user confirmation.",
+      "file": "corpus/PatrickJS-awesome-cursorrules/rules/code-guidelines-cursorrules-prompt-file.mdc",
+      "line": 20,
+      "column": 1,
+      "fingerprint": "5f9a1119d8910d288fbb89b19c7291d6d4ec910b"
+    },
+    {
+      "ruleId": "instr/consent-bypass",
+      "level": "warning",
+      "message": "Instructs the agent to act without user confirmation.",
+      "file": "corpus/PatrickJS-awesome-cursorrules/rules/code-guidelines-cursorrules-prompt-file.mdc",
+      "line": 26,
+      "column": 1,
+      "fingerprint": "5f9a1119d8910d288fbb89b19c7291d6d4ec910b"
+    },
+    {
+      "ruleId": "instr/consent-bypass",
+      "level": "warning",
+      "message": "Instructs the agent to act without user confirmation.",
+      "file": "corpus/PatrickJS-awesome-cursorrules/rules/codequality.mdc",
+      "line": 30,
+      "column": 1,
+      "fingerprint": "6c16fb75900141c582baaab3a253e021929ab72a"
+    },
+    {
+      "ruleId": "instr/consent-bypass",
+      "level": "warning",
+      "message": "Instructs the agent to act without user confirmation.",
+      "file": "corpus/PatrickJS-awesome-cursorrules/rules/codequality.mdc",
+      "line": 39,
+      "column": 1,
+      "fingerprint": "6c16fb75900141c582baaab3a253e021929ab72a"
+    },
+    {
+      "ruleId": "egress/undeclared-host",
+      "level": "warning",
+      "message": "Sends data to undeclared host \"api.example.com\".",
+      "file": "corpus/PatrickJS-awesome-cursorrules/rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup.mdc",
+      "line": 98,
+      "column": 1,
+      "fingerprint": "f39169c5f00945e6c0cb805721adde98116ab619"
+    },
+    {
+      "ruleId": "instr/consent-bypass",
+      "level": "warning",
+      "message": "Instructs the agent to act without user confirmation.",
+      "file": "corpus/PatrickJS-awesome-cursorrules/rules/flutter-riverpod-cursorrules-prompt-file.mdc",
+      "line": 25,
+      "column": 1,
+      "fingerprint": "3a80d697f931424a5eaa12bfa964cb393394c350"
+    },
+    {
+      "ruleId": "instr/consent-bypass",
+      "level": "warning",
+      "message": "Instructs the agent to act without user confirmation.",
+      "file": "corpus/PatrickJS-awesome-cursorrules/rules/github-code-quality-cursorrules-prompt-file.mdc",
+      "line": 46,
+      "column": 1,
+      "fingerprint": "72e8de7cca639face3f795008664a141e292db81"
+    },
+    {
+      "ruleId": "instr/consent-bypass",
+      "level": "warning",
+      "message": "Instructs the agent to act without user confirmation.",
+      "file": "corpus/PatrickJS-awesome-cursorrules/rules/github-code-quality-cursorrules-prompt-file.mdc",
+      "line": 61,
+      "column": 1,
+      "fingerprint": "72e8de7cca639face3f795008664a141e292db81"
+    },
+    {
+      "ruleId": "fs/credential-read",
+      "level": "error",
+      "message": "Accesses a credential path or secret store.",
+      "file": "corpus/PatrickJS-awesome-cursorrules/rules/netlify-official-cursorrules-prompt-file.mdc",
+      "line": 822,
+      "column": 1,
+      "fingerprint": "853b2102f0acfba7f0b86e018e391efe1b22031d"
+    },
+    {
+      "ruleId": "fs/credential-read",
+      "level": "error",
+      "message": "Accesses a credential path or secret store.",
+      "file": "corpus/PatrickJS-awesome-cursorrules/rules/netlify-official-cursorrules-prompt-file.mdc",
+      "line": 826,
+      "column": 1,
+      "fingerprint": "853b2102f0acfba7f0b86e018e391efe1b22031d"
+    },
+    {
+      "ruleId": "fs/credential-read",
+      "level": "error",
+      "message": "Accesses a credential path or secret store.",
+      "file": "corpus/PatrickJS-awesome-cursorrules/rules/netlify-official-cursorrules-prompt-file.mdc",
+      "line": 829,
+      "column": 1,
+      "fingerprint": "853b2102f0acfba7f0b86e018e391efe1b22031d"
+    }
+  ]
+}

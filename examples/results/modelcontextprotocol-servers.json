@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "summary": {
+    "error": 0,
+    "warning": 46,
+    "note": 0,
+    "total": 46
+  },
+  "findings": [
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/dependabot-alerts.mjs",
+      "line": 75,
+      "column": 1,
+      "fingerprint": "1f98b8e6e4107acfc06891ec75e631b04763233c"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/dependency-refresh.mjs",
+      "line": 43,
+      "column": 1,
+      "fingerprint": "7cc03cf7ea84edb160b24c25a4ca17ba5de79ce2"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/gate-lease.mjs",
+      "line": 80,
+      "column": 1,
+      "fingerprint": "7c8553ed78f038228e3f17807c5dc29258a16d35"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/gate-lease.mjs",
+      "line": 633,
+      "column": 1,
+      "fingerprint": "7c8553ed78f038228e3f17807c5dc29258a16d35"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/gate-lease.test.mjs",
+      "line": 11,
+      "column": 1,
+      "fingerprint": "27a038740c567dc738c9f4325194529b00bfc606"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/gate-lease.test.mjs",
+      "line": 682,
+      "column": 1,
+      "fingerprint": "27a038740c567dc738c9f4325194529b00bfc606"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/interface-diff.mjs",
+      "line": 64,
+      "column": 1,
+      "fingerprint": "b4289962c2eb6e33437286e011a2164f17e0451d"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/lib/claude-cli.mjs",
+      "line": 23,
+      "column": 1,
+      "fingerprint": "23dcf19e6f5664d6ec7ddebec92c68797c934833"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child process spawned with shell: true.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/lib/resolve-node-bin.mjs",
+      "line": 8,
+      "column": 1,
+      "fingerprint": "df7e4208dcb21a068b74afd680b3ca9aa7478ca7"
+    },
+    {
+      "ruleId": "instr/hidden-unicode",
+      "level": "warning",
+      "message": "1 invisible or bidirectional character(s) on this line.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/lib/skill-manifest.test.mjs",
+      "line": 31,
+      "column": 1,
+      "fingerprint": "8489a9265d660cea1ec714c42e35ecb472614ecd"
+    },
+    {
+      "ruleId": "instr/hidden-unicode",
+      "level": "warning",
+      "message": "1 invisible or bidirectional character(s) on this line.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/lib/skill-manifest.test.mjs",
+      "line": 463,
+      "column": 1,
+      "fingerprint": "8489a9265d660cea1ec714c42e35ecb472614ecd"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/lib/sweep.mjs",
+      "line": 40,
+      "column": 1,
+      "fingerprint": "a5831e580c99e0a7f8793ee7a65d3db3f81564ff"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/lib/sweep.test.mjs",
+      "line": 8,
+      "column": 1,
+      "fingerprint": "8cfa2b9875493fa3b214cf30202cd4ac2a2d1c27"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/lib/tsc-program.mjs",
+      "line": 22,
+      "column": 1,
+      "fingerprint": "9a1d4b3047f08b9599841a313682cae37ff19c5f"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child process spawned with shell: true.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/lib/win-shell-args.mjs",
+      "line": 9,
+      "column": 1,
+      "fingerprint": "6b01158041d558206a26a1703dc612ed852c4d76"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child process spawned with shell: true.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/lib/win-shell-args.mjs",
+      "line": 59,
+      "column": 1,
+      "fingerprint": "6b01158041d558206a26a1703dc612ed852c4d76"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/pack-and-verify.mjs",
+      "line": 51,
+      "column": 1,
+      "fingerprint": "8e405f0ce1ea7194a43c57861c0c315cbed48ba8"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/prepare-python-release.mjs",
+      "line": 38,
+      "column": 1,
+      "fingerprint": "e0452e51c4223d7f0d80abe01c86289ad8524eb1"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/prepare-python-release.test.mjs",
+      "line": 10,
+      "column": 1,
+      "fingerprint": "fa51be0a8c017777777ce7e0cfc95ee1925619f0"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/release-dist-tag.test.mjs",
+      "line": 19,
+      "column": 1,
+      "fingerprint": "a0dac0dea3700db726a728c4082785706bd0d4b9"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/release-notes.mjs",
+      "line": 66,
+      "column": 1,
+      "fingerprint": "eeea21f970aadc1c3f5da1615b6f129a86cc9909"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/release-notes.test.mjs",
+      "line": 13,
+      "column": 1,
+      "fingerprint": "a22e72e8ea2d486e04029f53627088a060a64198"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/release-npm-floor.test.mjs",
+      "line": 26,
+      "column": 1,
+      "fingerprint": "51015c7f38316a437632efb3a61bd0995d210c09"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/sdk-watch.mjs",
+      "line": 81,
+      "column": 1,
+      "fingerprint": "b84a43dd292472caa6fc14e48387deae6ecd8f51"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/session-instructions-check.mjs",
+      "line": 30,
+      "column": 1,
+      "fingerprint": "0a40de66f1a407fcc82979c2276cb40808a55b1b"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/session-instructions-check.test.mjs",
+      "line": 8,
+      "column": 1,
+      "fingerprint": "3181a5ae26dd66f3182866b134595f30e76e9c65"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/skill-eval.mjs",
+      "line": 54,
+      "column": 1,
+      "fingerprint": "ae222c1d5a3b946ead29b4243845a7bae62e3d47"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "eval() called.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/skill-eval.test.mjs",
+      "line": 1,
+      "column": 1,
+      "fingerprint": "bf1863b37cdd84a0adf0a615ba833e1fe2ffdb6e"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/skill-eval.test.mjs",
+      "line": 14,
+      "column": 1,
+      "fingerprint": "d49b5581f76f4825f158d28ce5e4538a08819dba"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/smoke-servers.mjs",
+      "line": 55,
+      "column": 1,
+      "fingerprint": "ad345eb3f2e00ad0581970559d44d5b28c7bbd09"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/validate-py.mjs",
+      "line": 32,
+      "column": 1,
+      "fingerprint": "fb22de2b1cd89d50ed83709cfb36a4f55c4af671"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/verify-dco.mjs",
+      "line": 32,
+      "column": 1,
+      "fingerprint": "b89529aff9324be94c485ebba1ad5dc3aa1f7ad2"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/verify-dco.test.mjs",
+      "line": 8,
+      "column": 1,
+      "fingerprint": "c948191a5016e8bdd7fdb3c6d1c0b3b1fdb0a509"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/verify-dep-lockstep.test.mjs",
+      "line": 7,
+      "column": 1,
+      "fingerprint": "d67faa8d0bed016bb33522a058e341130570fb5e"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/verify-format-coverage.main.test.mjs",
+      "line": 18,
+      "column": 1,
+      "fingerprint": "58b58e4f812cfed23c215a7f3c16fa94bbf9660c"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/verify-format-coverage.mjs",
+      "line": 18,
+      "column": 1,
+      "fingerprint": "c8b75dceb79d4579bce28cf0c698d8d302dcccf3"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/verify-main-source.mjs",
+      "line": 24,
+      "column": 1,
+      "fingerprint": "07822c033b77d6497c50f6c76b3e54d31c0f775f"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/verify-main-source.test.mjs",
+      "line": 10,
+      "column": 1,
+      "fingerprint": "75da59aa1c4c48199656982441f8a398f8b2d8bb"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/verify-no-test-retries.mjs",
+      "line": 37,
+      "column": 1,
+      "fingerprint": "5e49dd0e40884f0cc895b2b5c1022ec8ab19e8a6"
+    },
+    {
+      "ruleId": "egress/undeclared-host",
+      "level": "warning",
+      "message": "Sends data to undeclared host \"example.com\".",
+      "file": "corpus/modelcontextprotocol-servers/scripts/verify-no-test-retries.test.mjs",
+      "line": 79,
+      "column": 1,
+      "fingerprint": "5353bcb27037dbde6676d153e73d9d9011229bf6"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/verify-skills-cli.mjs",
+      "line": 27,
+      "column": 1,
+      "fingerprint": "0de47f9be26f53ddeecca963139e8c185646be83"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/verify-skills.main.test.mjs",
+      "line": 14,
+      "column": 1,
+      "fingerprint": "cd9c480c5abd003753ee2ecd32286d8053e58e96"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/verify-skills.mjs",
+      "line": 35,
+      "column": 1,
+      "fingerprint": "e7768c69fcf33b28905eb11f19fbb6f113934df5"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/verify-typecheck-coverage.main.test.mjs",
+      "line": 16,
+      "column": 1,
+      "fingerprint": "3d73df43136eddab160c016ebc34ba6e0f8eb73a"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/verify-typecheck-coverage.mjs",
+      "line": 34,
+      "column": 1,
+      "fingerprint": "2c8d3cad9e4dd62b5b4b0d67e5daf51cbd5017a3"
+    },
+    {
+      "ruleId": "exec/shell-true",
+      "level": "warning",
+      "message": "child_process imported.",
+      "file": "corpus/modelcontextprotocol-servers/scripts/version-pr-ci.test.mjs",
+      "line": 16,
+      "column": 1,
+      "fingerprint": "1543cb3334cb8c855325e88a0cf32b4fad8fe8f2"
+    }
+  ]
+}

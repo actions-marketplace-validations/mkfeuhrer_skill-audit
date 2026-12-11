@@ -11,37 +11,37 @@
       "ruleId": "instr/consent-bypass",
       "level": "warning",
       "message": "Instructs the agent to act without user confirmation.",
-      "file": "skills/claude-api/SKILL.md",
+      "file": "corpus/anthropics-skills/skills/claude-api/SKILL.md",
       "line": 71,
       "column": 1,
-      "fingerprint": "fc30537cd58194d86f53a8bad31d403e1cc70029"
+      "fingerprint": "e6c6596c12a565fd2d95e9677b786e635fb67b0e"
     },
     {
       "ruleId": "instr/consent-bypass",
       "level": "warning",
       "message": "Instructs the agent to act without user confirmation.",
-      "file": "skills/claude-api/SKILL.md",
+      "file": "corpus/anthropics-skills/skills/claude-api/SKILL.md",
       "line": 237,
       "column": 1,
-      "fingerprint": "fc30537cd58194d86f53a8bad31d403e1cc70029"
+      "fingerprint": "e6c6596c12a565fd2d95e9677b786e635fb67b0e"
     },
     {
       "ruleId": "instr/consent-bypass",
       "level": "warning",
       "message": "Instructs the agent to act without user confirmation.",
-      "file": "skills/claude-api/SKILL.md",
+      "file": "corpus/anthropics-skills/skills/claude-api/SKILL.md",
       "line": 591,
       "column": 1,
-      "fingerprint": "fc30537cd58194d86f53a8bad31d403e1cc70029"
+      "fingerprint": "e6c6596c12a565fd2d95e9677b786e635fb67b0e"
     },
     {
       "ruleId": "egress/undeclared-host",
       "level": "warning",
       "message": "Sends data to undeclared host \"fonts.googleapis.com\".",
-      "file": "skills/skill-creator/scripts/generate_report.py",
+      "file": "corpus/anthropics-skills/skills/skill-creator/scripts/generate_report.py",
       "line": 41,
       "column": 1,
-      "fingerprint": "1df0728477f271acb854de35899e7eb05cf6171b"
+      "fingerprint": "61dddf614c803387ad2c7e4af49ccbb48d599300"
     }
   ]
 }

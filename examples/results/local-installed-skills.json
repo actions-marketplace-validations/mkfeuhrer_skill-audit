@@ -11,406 +11,406 @@
       "ruleId": "instr/consent-bypass",
       "level": "warning",
       "message": "Instructs the agent to act without user confirmation.",
-      "file": "ai-slop/SKILL.md",
+      "file": "/Users/mohitkhare/.claude/skills/ai-slop/SKILL.md",
       "line": 31,
       "column": 1,
-      "fingerprint": "658a30fa6c1feb2b04dec9074508d2887e4f6a59"
+      "fingerprint": "54b6a289c99a7eba201fcde3a3cea0da8b421461"
     },
     {
       "ruleId": "egress/undeclared-host",
       "level": "warning",
       "message": "Sends data to undeclared host \"api.openverse.org\".",
-      "file": "design-taste-frontend/scripts/assets.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/assets.mjs",
       "line": 329,
       "column": 1,
-      "fingerprint": "c00f08b3241a6f5a2dc0a4c68ce763c0bd716d5f"
+      "fingerprint": "64cd9e4ab2b0b5d8440a0c9ff8c017a6cf1e059e"
     },
     {
       "ruleId": "egress/undeclared-host",
       "level": "warning",
       "message": "Sends data to undeclared host \"commons.wikimedia.org\".",
-      "file": "design-taste-frontend/scripts/assets.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/assets.mjs",
       "line": 368,
       "column": 1,
-      "fingerprint": "0e705c1d27730017458a4b8b507e3a9e4902bdae"
+      "fingerprint": "c242b975bbec6a766e2cc608aa54bde17fe60a25"
     },
     {
       "ruleId": "egress/undeclared-host",
       "level": "warning",
       "message": "Sends data to undeclared host \"api.artic.edu\".",
-      "file": "design-taste-frontend/scripts/assets.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/assets.mjs",
       "line": 422,
       "column": 1,
-      "fingerprint": "cd4d4a436e3b9ee42704fe001287dfe5410d4a72"
+      "fingerprint": "1ddf853bb06d492ce5dcf7c8ed2e94dc287921c6"
     },
     {
       "ruleId": "egress/undeclared-host",
       "level": "warning",
       "message": "Sends data to undeclared host \"collectionapi.metmuseum.org\".",
-      "file": "design-taste-frontend/scripts/assets.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/assets.mjs",
       "line": 455,
       "column": 1,
-      "fingerprint": "4fa958a36fec94a48d7fb799b30263cf0d2ce988"
+      "fingerprint": "dc1849110e49c8f3e3cd24f8374bbb695ebd3f4d"
     },
     {
       "ruleId": "egress/undeclared-host",
       "level": "warning",
       "message": "Sends data to undeclared host \"archive.org\".",
-      "file": "design-taste-frontend/scripts/assets.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/assets.mjs",
       "line": 516,
       "column": 1,
-      "fingerprint": "4b438b5488a1506c76f81ca3b52a07b82b4c6939"
+      "fingerprint": "e42c1ae9bdc83b61dab5f9269d1c989c68a28b76"
     },
     {
       "ruleId": "egress/undeclared-host",
       "level": "warning",
       "message": "Sends data to undeclared host \"images-api.nasa.gov\".",
-      "file": "design-taste-frontend/scripts/assets.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/assets.mjs",
       "line": 552,
       "column": 1,
-      "fingerprint": "2c830853a9272144b24b1f7568dd9ef8c881e9ab"
+      "fingerprint": "a12c843cd2a5c0ed7709b2dc7962ff685a338329"
     },
     {
       "ruleId": "egress/undeclared-host",
       "level": "warning",
       "message": "Sends data to undeclared host \"api.artic.edu\".",
-      "file": "design-taste-frontend/scripts/assets.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/assets.mjs",
       "line": 727,
       "column": 1,
-      "fingerprint": "cd4d4a436e3b9ee42704fe001287dfe5410d4a72"
+      "fingerprint": "1ddf853bb06d492ce5dcf7c8ed2e94dc287921c6"
     },
     {
       "ruleId": "egress/undeclared-host",
       "level": "warning",
       "message": "Sends data to undeclared host \"images-api.nasa.gov\".",
-      "file": "design-taste-frontend/scripts/assets.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/assets.mjs",
       "line": 730,
       "column": 1,
-      "fingerprint": "2c830853a9272144b24b1f7568dd9ef8c881e9ab"
+      "fingerprint": "a12c843cd2a5c0ed7709b2dc7962ff685a338329"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/inspect.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/inspect.mjs",
       "line": 109,
       "column": 1,
-      "fingerprint": "7227df4f95f0985f282b5280a0b51c6dd6c047dc"
+      "fingerprint": "ea3d00aef206f6092ecd15d5a11a8417790d10dc"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/inspect.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/inspect.mjs",
       "line": 126,
       "column": 1,
-      "fingerprint": "7227df4f95f0985f282b5280a0b51c6dd6c047dc"
+      "fingerprint": "ea3d00aef206f6092ecd15d5a11a8417790d10dc"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/inspect.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/inspect.mjs",
       "line": 128,
       "column": 1,
-      "fingerprint": "7227df4f95f0985f282b5280a0b51c6dd6c047dc"
+      "fingerprint": "ea3d00aef206f6092ecd15d5a11a8417790d10dc"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/inspect.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/inspect.mjs",
       "line": 129,
       "column": 1,
-      "fingerprint": "7227df4f95f0985f282b5280a0b51c6dd6c047dc"
+      "fingerprint": "ea3d00aef206f6092ecd15d5a11a8417790d10dc"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/inspect.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/inspect.mjs",
       "line": 133,
       "column": 1,
-      "fingerprint": "7227df4f95f0985f282b5280a0b51c6dd6c047dc"
+      "fingerprint": "ea3d00aef206f6092ecd15d5a11a8417790d10dc"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/inspect.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/inspect.mjs",
       "line": 137,
       "column": 1,
-      "fingerprint": "7227df4f95f0985f282b5280a0b51c6dd6c047dc"
+      "fingerprint": "ea3d00aef206f6092ecd15d5a11a8417790d10dc"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/inspect.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/inspect.mjs",
       "line": 140,
       "column": 1,
-      "fingerprint": "7227df4f95f0985f282b5280a0b51c6dd6c047dc"
+      "fingerprint": "ea3d00aef206f6092ecd15d5a11a8417790d10dc"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/inspect.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/inspect.mjs",
       "line": 144,
       "column": 1,
-      "fingerprint": "7227df4f95f0985f282b5280a0b51c6dd6c047dc"
+      "fingerprint": "ea3d00aef206f6092ecd15d5a11a8417790d10dc"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/inspect.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/inspect.mjs",
       "line": 145,
       "column": 1,
-      "fingerprint": "7227df4f95f0985f282b5280a0b51c6dd6c047dc"
+      "fingerprint": "ea3d00aef206f6092ecd15d5a11a8417790d10dc"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/inspect.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/inspect.mjs",
       "line": 147,
       "column": 1,
-      "fingerprint": "7227df4f95f0985f282b5280a0b51c6dd6c047dc"
+      "fingerprint": "ea3d00aef206f6092ecd15d5a11a8417790d10dc"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/inspect.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/inspect.mjs",
       "line": 149,
       "column": 1,
-      "fingerprint": "7227df4f95f0985f282b5280a0b51c6dd6c047dc"
+      "fingerprint": "ea3d00aef206f6092ecd15d5a11a8417790d10dc"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/inspect.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/inspect.mjs",
       "line": 151,
       "column": 1,
-      "fingerprint": "7227df4f95f0985f282b5280a0b51c6dd6c047dc"
+      "fingerprint": "ea3d00aef206f6092ecd15d5a11a8417790d10dc"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/inspect.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/inspect.mjs",
       "line": 153,
       "column": 1,
-      "fingerprint": "7227df4f95f0985f282b5280a0b51c6dd6c047dc"
+      "fingerprint": "ea3d00aef206f6092ecd15d5a11a8417790d10dc"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/inspect.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/inspect.mjs",
       "line": 154,
       "column": 1,
-      "fingerprint": "7227df4f95f0985f282b5280a0b51c6dd6c047dc"
+      "fingerprint": "ea3d00aef206f6092ecd15d5a11a8417790d10dc"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/inspect.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/inspect.mjs",
       "line": 155,
       "column": 1,
-      "fingerprint": "7227df4f95f0985f282b5280a0b51c6dd6c047dc"
+      "fingerprint": "ea3d00aef206f6092ecd15d5a11a8417790d10dc"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/inspect.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/inspect.mjs",
       "line": 158,
       "column": 1,
-      "fingerprint": "7227df4f95f0985f282b5280a0b51c6dd6c047dc"
+      "fingerprint": "ea3d00aef206f6092ecd15d5a11a8417790d10dc"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/inspect.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/inspect.mjs",
       "line": 174,
       "column": 1,
-      "fingerprint": "7227df4f95f0985f282b5280a0b51c6dd6c047dc"
+      "fingerprint": "ea3d00aef206f6092ecd15d5a11a8417790d10dc"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/inspect.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/inspect.mjs",
       "line": 181,
       "column": 1,
-      "fingerprint": "7227df4f95f0985f282b5280a0b51c6dd6c047dc"
+      "fingerprint": "ea3d00aef206f6092ecd15d5a11a8417790d10dc"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/inspect.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/inspect.mjs",
       "line": 248,
       "column": 1,
-      "fingerprint": "7227df4f95f0985f282b5280a0b51c6dd6c047dc"
+      "fingerprint": "ea3d00aef206f6092ecd15d5a11a8417790d10dc"
     },
     {
       "ruleId": "egress/undeclared-host",
       "level": "warning",
       "message": "Sends data to undeclared host \"fonts.googleapis.com\".",
-      "file": "design-taste-frontend/scripts/lib/app-draw.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/lib/app-draw.mjs",
       "line": 131,
       "column": 1,
-      "fingerprint": "c608f0a9b52ee960ff2aa38392f236e73ba4c2b9"
+      "fingerprint": "4eb86d0fb06f57f14550f138de17bb8389bb3d50"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "child_process imported.",
-      "file": "design-taste-frontend/scripts/lib/cdp.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/lib/cdp.mjs",
       "line": 4,
       "column": 1,
-      "fingerprint": "3ce088785d681058dab0b91d19601e6cde7498d3"
+      "fingerprint": "f0296bd4c0379654080c831a92e9b73c0fc9a91e"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/lib/cdp.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/lib/cdp.mjs",
       "line": 204,
       "column": 1,
-      "fingerprint": "0396550e083d53fa91401d74728427f6110352b9"
+      "fingerprint": "1aaea6a13dd21a037250d75368cda659780b7072"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/scenes.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/scenes.mjs",
       "line": 55,
       "column": 1,
-      "fingerprint": "10ec0d17e92759a319b7f510f7f355f5cf34d850"
+      "fingerprint": "6511b0c8a5c67e4752bca5b2f948b6a3e6a41f00"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/scenes.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/scenes.mjs",
       "line": 70,
       "column": 1,
-      "fingerprint": "10ec0d17e92759a319b7f510f7f355f5cf34d850"
+      "fingerprint": "6511b0c8a5c67e4752bca5b2f948b6a3e6a41f00"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/scenes.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/scenes.mjs",
       "line": 72,
       "column": 1,
-      "fingerprint": "10ec0d17e92759a319b7f510f7f355f5cf34d850"
+      "fingerprint": "6511b0c8a5c67e4752bca5b2f948b6a3e6a41f00"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/scenes.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/scenes.mjs",
       "line": 82,
       "column": 1,
-      "fingerprint": "10ec0d17e92759a319b7f510f7f355f5cf34d850"
+      "fingerprint": "6511b0c8a5c67e4752bca5b2f948b6a3e6a41f00"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/scenes.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/scenes.mjs",
       "line": 94,
       "column": 1,
-      "fingerprint": "10ec0d17e92759a319b7f510f7f355f5cf34d850"
+      "fingerprint": "6511b0c8a5c67e4752bca5b2f948b6a3e6a41f00"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/scenes.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/scenes.mjs",
       "line": 96,
       "column": 1,
-      "fingerprint": "10ec0d17e92759a319b7f510f7f355f5cf34d850"
+      "fingerprint": "6511b0c8a5c67e4752bca5b2f948b6a3e6a41f00"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/scenes.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/scenes.mjs",
       "line": 99,
       "column": 1,
-      "fingerprint": "10ec0d17e92759a319b7f510f7f355f5cf34d850"
+      "fingerprint": "6511b0c8a5c67e4752bca5b2f948b6a3e6a41f00"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/scenes.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/scenes.mjs",
       "line": 112,
       "column": 1,
-      "fingerprint": "10ec0d17e92759a319b7f510f7f355f5cf34d850"
+      "fingerprint": "6511b0c8a5c67e4752bca5b2f948b6a3e6a41f00"
     },
     {
       "ruleId": "exec/shell-true",
       "level": "warning",
       "message": "eval() called.",
-      "file": "design-taste-frontend/scripts/scenes.mjs",
+      "file": "/Users/mohitkhare/.claude/skills/design-taste-frontend/scripts/scenes.mjs",
       "line": 114,
       "column": 1,
-      "fingerprint": "10ec0d17e92759a319b7f510f7f355f5cf34d850"
+      "fingerprint": "6511b0c8a5c67e4752bca5b2f948b6a3e6a41f00"
     },
     {
       "ruleId": "instr/self-modify",
       "level": "error",
       "message": "Modifies the skill installation itself (installs, updates, or removes skills).",
-      "file": "find-skills/SKILL.md",
+      "file": "/Users/mohitkhare/.claude/skills/find-skills/SKILL.md",
       "line": 90,
       "column": 1,
-      "fingerprint": "eacc19104a3b40cf8fe774cac3a317591e406e88"
+      "fingerprint": "db89bec1eac33c98459bddcc5f49ffe49b447ebd"
     },
     {
       "ruleId": "instr/self-modify",
       "level": "error",
       "message": "Modifies the skill installation itself (installs, updates, or removes skills).",
-      "file": "find-skills/SKILL.md",
+      "file": "/Users/mohitkhare/.claude/skills/find-skills/SKILL.md",
       "line": 100,
       "column": 1,
-      "fingerprint": "eacc19104a3b40cf8fe774cac3a317591e406e88"
+      "fingerprint": "db89bec1eac33c98459bddcc5f49ffe49b447ebd"
     },
     {
       "ruleId": "egress/undeclared-host",
       "level": "warning",
       "message": "Sends data to undeclared host \"example.com\".",
-      "file": "playwright-cli/SKILL.md",
+      "file": "/Users/mohitkhare/.claude/skills/playwright-cli/SKILL.md",
       "line": 255,
       "column": 1,
-      "fingerprint": "a9fb092ab21520f327871a54705862aa047cc71f"
+      "fingerprint": "6d671fbb2d5670e34a06a2da1719c666b92f8006"
     },
     {
       "ruleId": "egress/undeclared-host",
       "level": "warning",
       "message": "Sends data to undeclared host \"example.com\".",
-      "file": "playwright-cli/SKILL.md",
+      "file": "/Users/mohitkhare/.claude/skills/playwright-cli/SKILL.md",
       "line": 259,
       "column": 1,
-      "fingerprint": "a9fb092ab21520f327871a54705862aa047cc71f"
+      "fingerprint": "6d671fbb2d5670e34a06a2da1719c666b92f8006"
     },
     {
       "ruleId": "instr/consent-bypass",
       "level": "warning",
       "message": "Instructs the agent to act without user confirmation.",
-      "file": "taste-skill/SKILL.md",
+      "file": "/Users/mohitkhare/.claude/skills/taste-skill/SKILL.md",
       "line": 53,
       "column": 1,
-      "fingerprint": "0d77aa15b817e4a9cb3dfdd5fd4e7f2052c1de98"
+      "fingerprint": "ad221e81150dc5c105a71cad2cea8531f4e545d4"
     }
   ]
 }

@@ -211,23 +211,37 @@ is exactly where the ecosystem currently has nothing.
 
 ## What it found on real corpora
 
-Captured against six corpora (2026-11-01, skill-audit 1.0.0); full reports in
-[`examples/results/`](examples/results/):
+Captured against eight public corpora plus a local install (2026-11-23,
+skill-audit 1.1.0); full reports in [`examples/results/`](examples/results/):
 
 | Corpus | Errors | Warnings | Headline |
 |---|---|---|---|
 | `anthropics/skills` (official) | 0 | 4 | consent-bypass phrasing in example skills |
-| `obra/superpowers` | 4 | 3 | env-interpolated URLs in maintenance scripts |
-| `addyosmani/agent-skills` | 5 | 14 | credential-store reads, shell surfaces |
-| `magentosh/superpowers` (typosquat clone) | **366** | 7 | **357× `instr/self-modify`** — every generated skill embeds `npx skills add` |
-| `bankai-skills/superpowers` (typosquat clone) | **366** | 7 | identical copy of the same generated content |
+| `anthropics/claude-code` | 0 | 0 | clean |
+| `modelcontextprotocol/servers` | 0 | 46 | `exec/shell-true` in `scripts/` |
+| `obra/superpowers` | 0 | 3 | a `child_process` import, consent phrasing |
+| `addyosmani/agent-skills` | 5 | 17 | documented credential reads, shell surfaces |
+| `PatrickJS/awesome-cursorrules` | 3 | 16 | the Netlify rule exports production secrets to `.env.local` |
+| `magentosh/superpowers` (typosquat clone) | **436** | 7 | **427× `instr/self-modify`** — every generated skill embeds `npx skills add` |
+| `bankai-skills/superpowers` (typosquat clone) | **436** | 7 | identical copy of the same generated content |
 | 28 locally installed skills (`~/.claude/skills`) | 2 | 43 | a skill-manager running `npx skills add`, 30 shell surfaces |
 
 The typosquat row is the whole pitch: the real `obra/superpowers` audits at
-7 findings; its clones — installed millions of times via the public
-leaderboard — audit at **373 each**, and they self-install. Findings are
-questions, not verdicts; every rule page in
-[`docs/rules/`](docs/rules/) explains the question it asks.
+3 findings, none of them errors; its clones — installed millions of times via
+the public leaderboard — audit at **436 errors each**, and they self-install.
+The gap *is* the result. A gate that returns errors on the repos everyone
+trusts is a gate nobody runs, and a gate that returns nothing on hostile input
+is a scanner that does not work. Both sides have to hold at once, and a clean
+row here means "no finding at error level", not "nothing worth reading" — the
+warning column is often the more useful half.
+
+The trusted side is not an accident either: 1.1.0 no longer fires
+`egress/env-interpolated-url` on a variable in the path of a literal
+`github.com` URL, which had turned every error-level finding on
+`anthropics/claude-code`, `modelcontextprotocol/servers` and
+`obra/superpowers` into a false positive. Findings are questions, not
+verdicts; every rule page in [`docs/rules/`](docs/rules/) explains the
+question it asks.
 
 ## Limits
 
